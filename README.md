@@ -1,6 +1,6 @@
 # Bootcamp 2024 Exams
 
-Solutions and supporting materials for the 42 exam exercises collected during
+Solutions and supporting materials for the42exam exercises collected during
 the July 2024 bootcamp period.
 
 ## Repository layout
