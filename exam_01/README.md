@@ -2,7 +2,7 @@
 
 Exercises in this exam set, grouped by level. Open an exercise guide for a task overview and file-by-file explanations.
 
-| Level | Exercise | Overview |
+| Level | Exercise | Overview -|
 | --- | --- | --- |
 | 0 | [`aff_a`](0/aff_a/README.md) | Write a program that takes a string, and displays the first 'a' character it encounters in it, followed by a newline. If there are no 'a' characters in the string, the program j... |
 | 0 | [`ft_countdown`](0/ft_countdown/README.md) | Write a program that displays all digits in descending order, followed by a newline. |
