@@ -1,0 +1,20 @@
+# pgcd
+
+**Exam set:** exam_04  
+**Level:** 0
+
+## Exercise overview
+
+Write a program that takes two strings representing two strictly positive integers that fit in an int.
+
+See [`subject.txt`](subject.txt) for the full statement, expected files, examples, and constraints.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `subject.txt` | Exercise statement, requirements, and allowed-function constraints. |
+| `examples.txt` | Supplementary sample inputs or outputs illustrating the task. |
+| `pgcd.c` | Primary C implementation of the exercise. |
+
+Tester scripts are intentionally not included; this guide describes the retained solution and reference materials.
